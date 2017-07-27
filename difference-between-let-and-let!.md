@@ -1,0 +1,1 @@
+[link](https://relishapp.com/rspec/rspec-core/v/2-5/docs/helper-methods/let-and-let)
